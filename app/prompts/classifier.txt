@@ -1,0 +1,2 @@
+Classify this YouTube comment into exactly one category: greeting, joke, question, attack, spam, unknown.
+Reply with JSON only: {"category": "...", "confidence": 0.0-1.0, "should_reply": true|false, "toxicity_score": 0.0-1.0 or null, "reason": "..."}

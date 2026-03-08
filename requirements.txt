@@ -1,0 +1,33 @@
+# Web
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Database
+sqlalchemy[asyncio]>=2.0.25
+asyncpg>=0.29.0
+psycopg2-binary>=2.9.9
+alembic>=1.13.0
+
+# Config & validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# HTTP & YouTube API
+httpx>=0.26.0
+google-api-python-client>=2.111.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# Vector & RAG
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+
+# Optional LLM (for classifier / reply generation)
+openai>=1.12.0
+
+# Redis (optional, for later)
+# redis>=5.0.0
+
+# Dev & test
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
